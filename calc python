@@ -1,0 +1,21 @@
+print("=== CALCULATOR ===")
+
+a = float(input("Number 1: "))
+b = float(input("Number 2: "))
+
+print("Choose: +  -  *  /")
+op = input("Your choice: ")
+
+if op == "+":
+    print("Result:", a + b)
+elif op == "-":
+    print("Result:", a - b)
+elif op == "*":
+    print("Result:", a * b)
+elif op == "/":
+    if b == 0:
+        print("Error: division by zero")
+    else:
+        print("Result:", a / b)
+else:
+    print("Unknown action")
